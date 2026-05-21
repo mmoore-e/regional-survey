@@ -1,0 +1,135 @@
+/* ── Lato font (self-contained, no internet required after build) ── */
+@font-face {
+  font-family: 'Lato';
+  font-weight: 300;
+  font-style: normal;
+  src: url('https://fonts.gstatic.com/s/lato/v24/S6u9w4BMUTPHh7USSwaPGQ.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Lato';
+  font-weight: 400;
+  font-style: normal;
+  src: url('https://fonts.gstatic.com/s/lato/v24/S6uyw4BMUTPHjx4wXg.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Lato';
+  font-weight: 700;
+  font-style: normal;
+  src: url('https://fonts.gstatic.com/s/lato/v24/S6u9w4BMUTPHh6UVSwaPGQ.woff2') format('woff2');
+}
+
+/* ── Base typography ─────────────────────────────── */
+body {
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  color: #333333;
+}
+
+/* ── Main section headings (h1) ──────────────────── */
+h1, h1.title {
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  font-size: 1.8em;
+  color: #2C6E9B;
+  padding-bottom: 0.4em;
+  border-bottom: 2px solid #2C6E9B;
+  margin-top: 1.5em;
+}
+
+/* ── Subsection headings ─────────────────────────── */
+h2 {
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  font-size: 1.25em;
+  color: #444444;
+  margin-top: 1.6em;
+}
+
+h3 {
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 1.05em;
+  color: #555555;
+}
+
+/* ── Gitbook sidebar ─────────────────────────────── */
+.book .book-summary {
+  font-family: 'Lato', sans-serif;
+  background: #f8f9fa;
+  border-right: 1px solid #e0e0e0;
+}
+
+.book .book-summary ul.summary li a {
+  font-size: 0.88em;
+  color: #444444;
+  padding: 4px 16px;
+}
+
+.book .book-summary ul.summary li.active > a {
+  color: #2C6E9B;
+  font-weight: 700;
+  border-left: 3px solid #2C6E9B;
+  background: #edf4fa;
+}
+
+.book .book-summary ul.summary li a:hover {
+  color: #2C6E9B;
+  background: #edf4fa;
+}
+
+/* ── Main content area ───────────────────────────── */
+.book .book-body .page-wrapper .page-inner {
+  max-width: 820px;
+  padding: 20px 40px 40px 40px;
+}
+
+/* ── Tables ──────────────────────────────────────── */
+table {
+  font-size: 0.92em;
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.2em 0;
+}
+
+th {
+  background-color: #2C6E9B;
+  color: white;
+  padding: 0.5em 0.8em;
+  text-align: left;
+}
+
+td {
+  padding: 0.4em 0.8em;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+tr:nth-child(even) {
+  background-color: #f7f9fc;
+}
+
+/* ── Blockquotes / callouts ──────────────────────── */
+blockquote {
+  border-left: 4px solid #2C6E9B;
+  background: #f0f6fb;
+  padding: 0.6em 1em;
+  margin: 1.2em 0;
+  border-radius: 0 4px 4px 0;
+  color: #444444;
+}
+
+/* ── Figure captions ─────────────────────────────── */
+.caption {
+  color: #777;
+  font-size: 0.87em;
+  font-style: italic;
+  text-align: center;
+  margin-top: 0.3em;
+}
+
+/* ── Navigation buttons ──────────────────────────── */
+.navigation .fa {
+  color: #2C6E9B;
+}

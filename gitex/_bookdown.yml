@@ -1,0 +1,10 @@
+book_filename: "regional-survey-analysis"
+new_session: yes
+output_dir: "docs"
+
+rmd_files:
+  - index.Rmd
+  - 01-background.Rmd
+  # Add new chapter files here as you build them out:
+  # - 02-methodology.Rmd
+  # - 03-sample-profile.Rmd
